@@ -1,5 +1,5 @@
 # Steps to Install Snagit
-## how to download
+## how to download Snagit
 ajdskf *asdfkjsakdj* kdkjfdgkdjkj k **button**
 1) sdfsdf
 2) sdjkfsjdf
@@ -7,3 +7,4 @@ ajdskf *asdfkjsakdj* kdkjfdgkdjkj k **button**
 ## sys reqs
 - sdfsdf
 - sdfsdf
+### hardware reqs
