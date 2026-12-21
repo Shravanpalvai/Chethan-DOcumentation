@@ -8,3 +8,5 @@ ajdskf *asdfkjsakdj* kdkjfdgkdjkj k **button**
 - sdfsdf
 - sdfsdf
 ### hardware reqs
+- 6 gb ram
+- min 80 GB hardisk
